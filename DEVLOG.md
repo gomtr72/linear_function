@@ -2,6 +2,7 @@
 name: 일차함수 학습기
 summary: 기울기와 y절편을 바꾸며 일차함수 그래프의 변화와 두 직선의 교점을 눈으로 확인하는 수학 학습 웹 앱
 status: done
+type: web
 stack: [HTML, CSS, JavaScript, Canvas]
 tool:
 portfolio: public
@@ -10,6 +11,7 @@ demo: https://gomtr72.github.io/linear_function/
 
 <!--
 status    : idea | in-progress | paused | done
+type      : web (웹앱) | desktop (PC 프로그램) | both (둘 다) | mobile (휴대폰 앱)
 tool      : Claude Code | Antigravity | 둘 다
 portfolio : public | summary | hidden
 2026-12-07 저장소의 코드와 커밋 기록을 바탕으로 정리한 기록이다.
